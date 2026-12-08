@@ -2,13 +2,17 @@
 
 這裡是 Shioaji Mod 的公開下載入口。下載及新版更新檢查不需要 GitHub 帳號、Token 或 GitHub CLI。
 
-> 目前尚未發布正式安裝檔。請勿將本頁成立視為新版已可下載。
+**目前正式版本：v0.1.04**
 
 ## 下載
 
+- **[Windows x64 安裝檔](https://github.com/tycheting/shioaji-mod-releases/releases/download/v0.1.04/Shioaji-Mod-0.1.04-windows-x64-setup.exe)**
+- **[Mac M 晶片 DMG](https://github.com/tycheting/shioaji-mod-releases/releases/download/v0.1.04/Shioaji-Mod-0.1.04-macos-arm64.dmg)**
+
+
 [查看正式版本與下載檔案](https://github.com/tycheting/shioaji-mod-releases/releases)
 
-正式版本發布後，請依電腦選擇：
+請依電腦選擇：
 
 - **Windows x64**：下載檔名結尾為 `-windows-x64-setup.exe` 的安裝程式。
 - **Mac Apple Silicon（M 晶片）**：首次安裝下載 `-macos-arm64.dmg`。
