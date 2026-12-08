@@ -7,7 +7,7 @@
 ## 下載
 
 - **[Windows x64 安裝檔](https://github.com/tycheting/shioaji-mod-releases/releases/download/v0.1.04/Shioaji-Mod-0.1.04-windows-x64-setup.exe)**
-- **[Mac M 晶片 DMG](https://github.com/tycheting/shioaji-mod-releases/releases/download/v0.1.04/Shioaji-Mod-0.1.04-macos-arm64.dmg)**
+- **Mac M 晶片：v0.1.04 有首次開啟的簽章問題，修正版驗證中，請暫勿下載此版。**
 
 
 [查看正式版本與下載檔案](https://github.com/tycheting/shioaji-mod-releases/releases)
